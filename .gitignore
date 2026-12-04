@@ -1,0 +1,12 @@
+# Only foundation-07 to foundation-10 are in this repo
+/foundation-01/
+/foundation-02/
+/foundation-03/
+/foundation-04/
+/foundation-05/
+/foundation-06/
+# old copy of foundation-08 (moved to /foundation-08)
+/foundation-07/foundation-08/
+
+node_modules
+dist

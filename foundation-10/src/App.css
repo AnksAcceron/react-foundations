@@ -1,0 +1,105 @@
+/* ===== Header card ===== */
+.shell {
+  margin: 40px auto 0;
+  width: min(640px, calc(100% - 32px));
+  padding: 32px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.shell h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.shell p {
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+/* ===== Tabs ===== */
+.tab {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--code-bg);
+}
+
+.tab button {
+  flex: 1;
+  padding: 10px 16px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.tab button:hover {
+  color: var(--text-h);
+  background: var(--accent-bg);
+}
+
+/* the tab you last clicked stays highlighted while it has focus */
+.tab button:focus-visible,
+.tab button:focus {
+  outline: none;
+  color: var(--accent);
+  background: var(--bg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.tab button:active {
+  transform: scale(0.98);
+}
+
+/* ===== Page heading + form area ===== */
+#root > h1 {
+  font-size: 40px;
+  margin: 40px 0 16px;
+}
+
+#root > div:not(.shell) {
+  margin: 0 auto 24px;
+  width: min(640px, calc(100% - 32px));
+  padding: 32px;
+  box-sizing: border-box;
+  border: 1px dashed var(--accent-border);
+  border-radius: 16px;
+  background: var(--accent-bg);
+}
+
+#root > div:not(.shell) h1 {
+  font-size: 28px;
+  margin: 0;
+  color: var(--accent);
+}
+
+#root > h2 {
+  margin: 0 0 40px;
+  color: var(--text);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+  .shell {
+    padding: 20px;
+  }
+
+  .tab {
+    flex-direction: column;
+  }
+
+  #root > h1 {
+    font-size: 28px;
+  }
+}
